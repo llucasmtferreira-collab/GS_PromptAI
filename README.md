@@ -15,7 +15,7 @@
 
 ## O que o projeto faz
 
-O **OrbitGuard** é um sistema de monitoramento operacional de um satélite LEO (Low Earth Orbit) de telecomunicações que provê internet para comunidades rurais no Brasil. O sistema simula dados de telemetria em tempo real, aplica lógica de alertas em Python e usa IA generativa para analisar anomalias e traduzir cada falha técnica em impacto concreto para as comunidades servidas — escolas, postos de saúde e cooperativas agrícolas.
+O **OrbitGuard** é um sistema de monitoramento operacional de um satélite LEO (Low Earth Orbit) de telecomunicações que provê internet para comunidades rurais no Brasil. O sistema simula dados de telemetria em tempo real, aplica lógica de alertas em Python e usa IA generativa para analisar anomalias e traduzir cada falha técnica em impacto concreto para as comunidades servidas escolas, postos de saúde e cooperativas agrícolas.
 
 A IA recebe os dados já processados pelo código Python (status calculado, alertas identificados) e gera uma análise contextualizada em linguagem natural, sempre conectando o problema técnico ao impacto humano na Terra.
 
@@ -23,7 +23,7 @@ A IA recebe os dados já processados pelo código Python (status calculado, aler
 
 ## Persona atendida
 
-**NOC Engineer da operadora OrbitGuard** — responsável por monitorar a saúde do satélite 24/7 e tomar decisões operacionais que afetam diretamente a conectividade de aproximadamente 10.000 usuários rurais. Precisa de diagnóstico rápido, impacto claro e recomendação objetiva — sem rodeios.
+**NOC Engineer da operadora OrbitGuard** responsável por monitorar a saúde do satélite 24/7 e tomar decisões operacionais que afetam diretamente a conectividade de aproximadamente 10.000 usuários rurais. Precisa de diagnóstico rápido, impacto claro e recomendação objetiva sem rodeios.
 
 ---
 
@@ -98,9 +98,9 @@ Destaques da estratégia de prompting:
 
 ## Limitações conhecidas
 
-- Os dados de telemetria são simulados — não refletem nenhum satélite real em operação
-- O sistema não tem persistência entre sessões — histórico é perdido ao reiniciar
-- A saída é exclusivamente via terminal — não há interface web ou dashboard
+- Os dados de telemetria são simulados não refletem nenhum satélite real em operação
+- O sistema não tem persistência entre sessões histórico é perdido ao reiniciar
+- A saída é exclusivamente via terminal não há interface web ou dashboard
 - Respostas da IA podem variar entre chamadas por ser um modelo não-determinístico
 
 ---
@@ -111,7 +111,7 @@ Destaques da estratégia de prompting:
 O Brasil tem mais de 5.000 municípios com cobertura de internet abaixo de 50%. Escolas em zonas rurais operam sem conectividade, postos de saúde não acessam prontuários eletrônicos e cooperativas agrícolas perdem produtividade por falta de telemetria de precisão. Um satélite LEO de telecomunicações operando de forma estável e monitorado por IA resolve esse problema de acesso de forma escalável, sem depender de infraestrutura terrestre de cabos ou torres.
 
 **2. Quem paga pela solução:**
-Modelo híbrido. O setor público — MEC, Ministério da Saúde e ANATEL — paga pela conectividade de escolas e postos de saúde via programas como Programa Banda Larga nas Escolas e Conecta SUS. O setor privado — cooperativas agrícolas, operadoras de frota logística e agronegócio de precisão — paga por planos de assinatura B2B com SLA garantido.
+Modelo híbrido. O setor público MEC, Ministério da Saúde e ANATEL paga pela conectividade de escolas e postos de saúde via programas como Programa Banda Larga nas Escolas e Conecta SUS. O setor privado cooperativas agrícolas, operadoras de frota logística e agronegócio de precisão paga por planos de assinatura B2B com SLA garantido.
 
 **3. Métrica de impacto:**
 Um satélite ConnectSat operando 100% saudável por 1 ano conectaria aproximadamente 3.200 escolas rurais com acesso estável, viabilizaria cerca de 850.000 consultas de telemedicina em postos isolados e geraria em torno de R$ 120 milhões em valor econômico para o agronegócio via telemetria de irrigação e safra. A interrupção de 1 hora equivale a aproximadamente 400 aulas canceladas e 100 atendimentos médicos remotos perdidos.
