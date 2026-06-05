@@ -1,0 +1,48 @@
+{
+  "cenarios": [
+    {
+      "nome": "operacao_nominal",
+      "descricao": "Todos os parâmetros dentro dos limites normais",
+      "dados": {
+        "latencia_ms": 35,
+        "throughput_mbps": 980,
+        "temperatura_transponder": 40,
+        "saude_antena": 97,
+        "beam_steering": "OK"
+      }
+    },
+    {
+      "nome": "degradacao_termica",
+      "descricao": "Transponder aquecendo — atenção necessária",
+      "dados": {
+        "latencia_ms": 130,
+        "throughput_mbps": 520,
+        "temperatura_transponder": 72,
+        "saude_antena": 85,
+        "beam_steering": "OK"
+      }
+    },
+    {
+      "nome": "falha_multipla_critica",
+      "descricao": "Temperatura crítica + antena comprometida + latência alta",
+      "dados": {
+        "latencia_ms": 290,
+        "throughput_mbps": 110,
+        "temperatura_transponder": 88,
+        "saude_antena": 45,
+        "beam_steering": "DESALINHADO"
+      }
+    },
+    {
+      "nome": "beam_desalinhado",
+      "descricao": "Feixe fora de apontamento — cobertura comprometida",
+      "dados": {
+        "latencia_ms": 40,
+        "throughput_mbps": 200,
+        "temperatura_transponder": 38,
+        "saude_antena": 91,
+        "beam_steering": "DESALINHADO"
+      }
+    }
+  ]
+}
