@@ -2,7 +2,6 @@
 
 **FIAP · Ciência da Computação · Global Solution 2026.1**
 **Disciplina:** Prompt Engineering and Artificial Intelligence
-**Trilha:** ConnectSat — Conectividade Rural
 
 ---
 
@@ -16,7 +15,7 @@
 
 ## O que o projeto faz
 
-O **OrbitGuard** é um sistema de monitoramento operacional de um satélite LEO (Low Earth Orbit) de telecomunicações que provê internet para comunidades rurais no Brasil. O sistema simula dados de telemetria em tempo real, aplica lógica de alertas em Python e usa IA generativa (ATLAS) para analisar anomalias e traduzir cada falha técnica em impacto concreto para as comunidades servidas — escolas, postos de saúde e cooperativas agrícolas.
+O **OrbitGuard** é um sistema de monitoramento operacional de um satélite LEO (Low Earth Orbit) de telecomunicações que provê internet para comunidades rurais no Brasil. O sistema simula dados de telemetria em tempo real, aplica lógica de alertas em Python e usa IA generativa para analisar anomalias e traduzir cada falha técnica em impacto concreto para as comunidades servidas — escolas, postos de saúde e cooperativas agrícolas.
 
 A IA recebe os dados já processados pelo código Python (status calculado, alertas identificados) e gera uma análise contextualizada em linguagem natural, sempre conectando o problema técnico ao impacto humano na Terra.
 
